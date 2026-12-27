@@ -29,3 +29,20 @@ The repository must be public. This command runs whatever is in the script, so o
 The stress tests in OCCT and Cinebench must be started by hand.
 
 Reports are saved in `C:\LaptopCheck`. Copy what you need before using option 7. Reports contain the laptop's serial number, so do not commit them to this repository.
+
+## Check by hand
+
+The script cannot test these.
+
+- **Screen:** look for dead pixels, bright patches or flicker on plain white and plain black images.
+- **Keyboard and touchpad:** press every key, and try clicking and scrolling.
+- **Ports:** try every USB port, HDMI, the headphone jack and the charging port. Wiggle the charger plug gently to see if charging cuts out.
+- **Wireless, camera and sound:** connect to Wi-Fi and Bluetooth, then test the webcam, microphone and speakers.
+- **Body:** look for a loose hinge, liquid marks, missing screws, or a bulging base or touchpad. Bulging can mean a swollen battery, so do not buy it.
+- **Battery in use:** unplug the charger for 10-15 minutes and watch for sudden drops or a shutdown.
+
+## Check ownership before paying
+
+- **Serial number:** the one in the report should match the sticker on the laptop. Look it up on the manufacturer's warranty page too.
+- **BIOS:** make sure it opens without a password.
+- **Accounts:** have the seller sign out and reset Windows, then go through setup far enough to see that it does not ask for a company or school login.
