@@ -1,0 +1,5 @@
+# Reports contain the laptop serial number
+report.txt
+battery.html
+battery.xml
+installed-by-script.txt
